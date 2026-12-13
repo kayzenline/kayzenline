@@ -1,6 +1,6 @@
-# Jiawen (Eddie) Lin
+[![Eddie Lin · Backend systems and AI agents. An animated signal landscape inspired by AgentOps.](./assets/signal.svg)](https://eddielindev.com)
 
-I study computer science at UNSW Sydney and build Python backends for AI agents. A question behind much of my work is *how do you check an agent’s answer after it has called a tool?*
+I’m Jiawen (Eddie) Lin, a computer science student at UNSW Sydney. I build Python backends for AI agents, with a particular interest in how you can trace an answer back to a source or a tool call.
 
 [Portfolio](https://eddielindev.com) · [中文博客](https://eddielindev.com/zh/blog) · [Email](mailto:notedision@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jiawen-lin-60327b378)
 
@@ -14,12 +14,12 @@ One bug shaped the design. My tests with a fake model passed, but a live model k
 
 ## More projects
 
-| Project | What you can do with it |
-| --- | --- |
-| [AI News Agent](https://github.com/kayzenline/ai-news-agent) | Pick topics for a daily briefing. A Python tool-calling loop gathers stories, and the backend checks each item’s source before publishing it. |
-| [Slides to Obsidian](https://github.com/kayzenline/slides-to-obsidian) | Turn a lecture deck into notes with Chinese explanations, English terminology and worked examples. The skill reuses course context across lectures. |
-| [Rail Network Simulator](https://github.com/kayzenline/rail-network-sim) | Advance a railway one tick at a time. Watch freight spoil, tracks wear out and repair trains bring broken links back into service. Built in Java 21. |
-| [AI Copilot Extension](https://github.com/kayzenline/ai-copilot-extension) | Select text on a page and get an explanation in Chrome’s side panel. The TypeScript extension supports hosted models and on-device Gemini Nano. |
+<p>
+  <a href="https://github.com/kayzenline/ai-news-agent"><img width="392" src="./assets/news.svg" alt="AI News Agent — A daily briefing with a source behind each story, checked before publication. Python · FastAPI." /></a>
+  <a href="https://github.com/kayzenline/slides-to-obsidian"><img width="392" src="./assets/notes.svg" alt="Slides to Obsidian — Turn lecture slides into bilingual notes with definitions and worked examples. Claude Code · Markdown." /></a>
+  <a href="https://github.com/kayzenline/rail-network-sim"><img width="392" src="./assets/rail.svg" alt="Rail Network Simulator — Run a railway tick by tick as freight ages, tracks wear out and repair trains arrive. Java 21 · Gradle." /></a>
+  <a href="https://github.com/kayzenline/ai-copilot-extension"><img width="392" src="./assets/copilot.svg" alt="AI Copilot Extension — Select text on a page for an explanation from a hosted model or Gemini Nano. TypeScript · Chrome." /></a>
+</p>
 
 ## Open source
 
