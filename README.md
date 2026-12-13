@@ -1,28 +1,29 @@
 # Jiawen (Eddie) Lin
 
-Computer Science undergraduate at UNSW Sydney, focused on backend and AI agent application development.
+I study computer science at UNSW Sydney and build Python backends for AI agents. A question behind much of my work is *how do you check an agent’s answer after it has called a tool?*
 
-## What I'm building
+[Portfolio](https://eddielindev.com) · [中文博客](https://eddielindev.com/zh/blog) · [Email](mailto:notedision@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jiawen-lin-60327b378)
 
-- **[AgentOps](https://github.com/kayzenline/AI-Autonomous-Incident-Diagnosis-Platform)**: Read-only autonomous incident diagnosis agent: a bounded LangGraph loop (at most 8 tool calls, 60s timeout) investigates metrics, logs and deploys, and every hypothesis must cite verified evidence from an evidence ledger; results stream over SSE. *Python, FastAPI, LangGraph, PostgreSQL*
-- **[ai-news-agent](https://github.com/kayzenline/ai-news-agent)**: Daily personalised news briefing agent with a hand-written tool-calling loop (no agent framework), evidence-cited drafts with server-side validation, and 189 pytest tests. *Python, FastAPI, SQLite*
-- **[x-report-reminder](https://github.com/kayzenline/x-report-reminder)**: Async pipeline that turns tracked X posts and linked pages into structured LLM summaries in Obsidian, with idempotent runs and prefix-cache-friendly prompts. *Python, asyncio, SQLite*
-- **[ai-copilot-extension](https://github.com/kayzenline/ai-copilot-extension)**: Chrome MV3 browser assistant with a provider factory over Gemini, OpenAI-compatible APIs and on-device Gemini Nano; CI with 33 Vitest tests. *TypeScript, Vitest*
-- **[Project-Bounty](https://github.com/kayzenline/Project-Bounty)** (team): REST backend; I built 4 endpoints with session validation, ownership checks and Jest HTTP tests, and migrated auth modules to TypeScript. *TypeScript, Express, Jest*
-- **[mcp-stream-http](https://github.com/kayzenline/mcp-stream-http)**: Zero-dependency Python MCP client and server over raw TCP sockets, with HTTP/1.1 connection pooling, chunked SSE progress streaming and targeted cancellation. *Python, sockets, HTTP/1.1*
-- **[slides-to-obsidian](https://github.com/kayzenline/slides-to-obsidian)**: Open-source Claude Code skill that turns lecture decks (PDF/PPTX/HTML) into bilingual Obsidian notes, using a two-pass design. *Python, evals*
+## AgentOps · investigating service incidents
+
+Given a service alert, [AgentOps](https://github.com/kayzenline/AI-Autonomous-Incident-Diagnosis-Platform) reads metrics, logs and deployment history. Each proposed cause points back to evidence gathered during that run. You can follow the investigation as it happens and inspect the observations behind the final report.
+
+One bug shaped the design. My tests with a fake model passed, but a live model kept inventing fields in the diagnosis report. I traced the failure to a missing schema in the model’s prompt, fixed it and reran the same scenarios. The measurement log includes both runs.
+
+[Live model evaluations](https://github.com/kayzenline/AI-Autonomous-Incident-Diagnosis-Platform/blob/main/evals/measurements/README.md) · [Engineering write-up](https://eddielindev.com/blog/agentops-m1-to-m7) · [中文复盘](https://eddielindev.com/zh/blog/agentops-m1-to-m7)
+
+## More projects
+
+| Project | What you can do with it |
+| --- | --- |
+| [AI News Agent](https://github.com/kayzenline/ai-news-agent) | Pick topics for a daily briefing. A Python tool-calling loop gathers stories, and the backend checks each item’s source before publishing it. |
+| [Slides to Obsidian](https://github.com/kayzenline/slides-to-obsidian) | Turn a lecture deck into notes with Chinese explanations, English terminology and worked examples. The skill reuses course context across lectures. |
+| [Rail Network Simulator](https://github.com/kayzenline/rail-network-sim) | Advance a railway one tick at a time. Watch freight spoil, tracks wear out and repair trains bring broken links back into service. Built in Java 21. |
+| [AI Copilot Extension](https://github.com/kayzenline/ai-copilot-extension) | Select text on a page and get an explanation in Chrome’s side panel. The TypeScript extension supports hosted models and on-device Gemini Nano. |
 
 ## Open source
 
-- **MLflow**: [#26485](https://github.com/mlflow/mlflow/pull/26485)
-- **DSPy**: [#10575](https://github.com/stanfordnlp/dspy/pull/10575)
-- **cua**: [#5125](https://github.com/trycua/cua/pull/5125) (co-author)
-- **magents**: [#49](https://github.com/abnegate/magents/pull/49)
-
-## Tech stack
-
-Python · FastAPI · Pydantic · SQL/SQLite · TypeScript · Node.js · Express · C/C++ · LLM tool calling & multi-provider APIs · Git · GitHub Actions · Linux
-
-## Contact
-
-[eddielindev.com](https://eddielindev.com) · [notedision@gmail.com](mailto:notedision@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jiawen-lin-60327b378)
+- [DSPy](https://github.com/stanfordnlp/dspy/pull/10575) — Made Python’s `A | B` and `Union[A, B]` render consistently in adapter prompts.
+- [MLflow](https://github.com/mlflow/mlflow/pull/26485) — Fixed name and ID validation so a trailing newline can’t slip through.
+- [magents](https://github.com/abnegate/magents/pull/49) — Fixed search snippets that could cut through a multibyte character.
+- [cua](https://github.com/trycua/cua/pull/5125) — Co-authored a macOS fix so one window with invalid bounds can’t break the whole window listing.
