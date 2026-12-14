@@ -65,7 +65,7 @@ All 87 runs finished (`M4` **73.3% Top-1** vs. single-shot `M3` **85.0%**, with 
     </tr>
     <tr>
       <td width="56" align="center" valign="middle">
-        <a href="https://github.com/kayzenline/duxiaoman-portfolio-loop">
+        <a href="https://github.com/kayzenline/portfolio-rebalancer">
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/portfolio.svg">
             <source media="(prefers-color-scheme: light)" srcset="./assets/icons/portfolio-light.svg">
@@ -74,7 +74,7 @@ All 87 runs finished (`M4` **73.3% Top-1** vs. single-shot `M3` **85.0%**, with 
         </a>
       </td>
       <td>
-        <a href="https://github.com/kayzenline/duxiaoman-portfolio-loop"><strong>Portfolio Rebalancer</strong></a> · <code>React</code><br>
+        <a href="https://github.com/kayzenline/portfolio-rebalancer"><strong>Portfolio Rebalancer</strong></a> · <code>React</code><br>
         Simulates trades at fixed prices and shows changes in portfolio concentration.
       </td>
     </tr>

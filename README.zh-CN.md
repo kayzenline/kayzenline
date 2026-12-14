@@ -65,7 +65,7 @@
     </tr>
     <tr>
       <td width="56" align="center" valign="middle">
-        <a href="https://github.com/kayzenline/duxiaoman-portfolio-loop">
+        <a href="https://github.com/kayzenline/portfolio-rebalancer">
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/portfolio.svg">
             <source media="(prefers-color-scheme: light)" srcset="./assets/icons/portfolio-light.svg">
@@ -74,7 +74,7 @@
         </a>
       </td>
       <td>
-        <a href="https://github.com/kayzenline/duxiaoman-portfolio-loop"><strong>Portfolio Rebalancer</strong></a> · <code>React</code><br>
+        <a href="https://github.com/kayzenline/portfolio-rebalancer"><strong>Portfolio Rebalancer</strong></a> · <code>React</code><br>
         用固定行情逐笔模拟调仓，比较交易前后的持仓比例和集中度。
       </td>
     </tr>
