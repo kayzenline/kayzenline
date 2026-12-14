@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 140" width="392" height="140" role="img" aria-label="AI Copilot Extension">
- <rect x=".5" y=".5" width="391" height="139" rx="11" fill="#23252c" stroke="#454047"/>
- <g font-family="Arial,Helvetica,sans-serif"><text x="20" y="30" font-family="Menlo,monospace" font-size="12" fill="#f2bc94">TypeScript · Chrome</text>
- <text x="19" y="65" font-size="23" font-weight="bold" fill="#fff2df">AI Copilot Extension</text>
- <text x="20" y="98" font-size="15" fill="#dfd9d3">Select text on a page for an explanation</text><text x="20" y="119" font-size="15" fill="#dfd9d3">from a hosted model or Gemini Nano.</text></g>
- <g transform="translate(344 18)" fill="none" stroke="#efb58c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="26" height="21" rx="3"/><path d="M2 10h26M18 10v15M5 7h2m2 0h2m10 8h4m-4 3h3"/></g></svg>
