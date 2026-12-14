@@ -1,4 +1,9 @@
-[![林佳文 Eddie Lin · 后端工程与 AI 智能体](./assets/signal.svg)](https://eddielindev.com/zh)
+<a href="https://eddielindev.com/zh">
+  <picture>
+    <source media="(max-width: 640px)" srcset="./assets/agentops-mobile.svg">
+    <img width="100%" src="./assets/agentops.svg" alt="林佳文 Eddie Lin · 后端工程与 AI 智能体。AgentOps 排查模拟结账超时，追踪到支付服务的数据库连接池，核验诊断证据。">
+  </picture>
+</a>
 
 [English](https://github.com/kayzenline) · [个人网站](https://eddielindev.com/zh) · [技术博客](https://eddielindev.com/zh/blog) · [邮箱](mailto:notedision@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jiawen-lin-60327b378)
 
@@ -10,7 +15,7 @@
 
 用模拟模型测试时一切正常，换成 DeepSeek 后，**87 次运行只完成了 8 次**。复现问题时，我发现模型会编造报告字段。于是我在提示词里补上报告结构和工具说明，开启 JSON 模式，用同样的 29 个场景各跑了 3 次。
 
-[![修复前后完成的运行次数。每列代表一个场景，每行代表一轮测试，铜色方格表示运行完成。左侧为修复前的 8/87，右侧为修复后的 87/87。](./assets/agentops-runs.svg)](https://github.com/kayzenline/AI-Autonomous-Incident-Diagnosis-Platform/blob/main/evals/measurements/README.md)
+[![修复前后完成的运行次数。每列代表一个场景，每行代表一轮测试，青色方格表示运行完成。左侧为修复前的 8/87，右侧为修复后的 87/87。](./assets/agentops-runs.svg)](https://github.com/kayzenline/AI-Autonomous-Incident-Diagnosis-Platform/blob/main/evals/measurements/README.md)
 
 修复后，87 次运行全部完成，**结账超时这个案例却连续 3 次误诊**。智能体查到下游超时就停了。我在提示词里加了一条要求，让它继续追查下游服务。再次单独测试这个场景时，3 次都定位到了支付服务的数据库连接池耗尽问题。
 

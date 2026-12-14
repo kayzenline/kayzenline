@@ -1,4 +1,9 @@
-[![Eddie Lin · Backend systems and AI agents](./assets/signal.svg)](https://eddielindev.com)
+<a href="https://eddielindev.com">
+  <picture>
+    <source media="(max-width: 640px)" srcset="./assets/agentops-mobile.svg">
+    <img width="100%" src="./assets/agentops.svg" alt="Eddie Lin · Backend systems and AI agents. AgentOps traces a simulated checkout timeout to the payments database pool and verifies the evidence.">
+  </picture>
+</a>
 
 [中文](https://github.com/kayzenline/kayzenline/blob/main/README.zh-CN.md) · [Portfolio](https://eddielindev.com) · [Blog](https://eddielindev.com/blog) · [Email](mailto:notedision@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jiawen-lin-60327b378)
 
@@ -10,7 +15,7 @@ In [this test case](https://github.com/kayzenline/AI-Autonomous-Incident-Diagnos
 
 My tests passed with a mock model. With DeepSeek, only **8 of 87 runs finished**. When I reproduced the failure, the model invented report fields. I added the missing schema and tool descriptions to the prompt, enabled JSON mode and reran the same 29 scenarios three times each.
 
-[![Completed runs before and after the fix. Each column is one scenario, each row a repeat. Copper squares mark the 8 of 87 runs that finished before the fix and all 87 after.](./assets/agentops-runs.svg)](https://github.com/kayzenline/AI-Autonomous-Incident-Diagnosis-Platform/blob/main/evals/measurements/README.md)
+[![Completed runs before and after the fix. Each column is one scenario, each row a repeat. Cyan squares mark the 8 of 87 runs that finished before the fix and all 87 after.](./assets/agentops-runs.svg)](https://github.com/kayzenline/AI-Autonomous-Incident-Diagnosis-Platform/blob/main/evals/measurements/README.md)
 
 All 87 runs finished. **The agent still got the checkout case wrong three times.** It stopped at the timeout. Once I asked it to trace failing dependencies, it identified the exhausted connection pool in all three follow-up runs.
 
